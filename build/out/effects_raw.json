@@ -1,0 +1,1898 @@
+[
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Classic",
+  "icon": "Classic Notification.png",
+  "desc": "The Same as Before"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Shinto Shrine",
+  "icon": "Shinto Shrine Notification.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Crystal",
+  "icon": "Crystal Notification.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Starlight",
+  "icon": "Starlight Notification.png",
+  "desc": "Starlight Membership"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Summer Gala",
+  "icon": "Summer Gala Notification.png",
+  "desc": "Happy Summer Gala"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Lightborn's Declaration",
+  "icon": "Lightborn's Declaration Notification.png",
+  "desc": "Obtain via Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Blazing West Killing Notification",
+  "icon": "Blazing West Killing Notification.png",
+  "desc": "Obtained from the Blazing West event for free, by logging in on December 5."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "MLBB x Star Wars Killing Notification",
+  "icon": "MLBB x Star Wars Killing Notification.png",
+  "desc": "Obtained by exchanging from the \"MLBB x Star Wars\" event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "One shall stand, one shall fall.",
+  "icon": "One shall stand, one shall fall. Killing Notification.png",
+  "desc": "MLBB X Transformers series killing notification. Obtained after collecting the MLBB X Transformers series skins."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Twilight Orb Killing Notification",
+  "icon": "Twilight Orb Killing Notification.png",
+  "desc": "Killing notification. Obtained via 2021 Fate Deniers event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "M3 Glorious Notification",
+  "icon": "M3 Glorious Notification.png",
+  "desc": "Killing notification. Obtained via 2021 M3 Pass."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Showdown Killing Notification",
+  "icon": "Showdown Killing Notification.png",
+  "desc": "Killing Notification. Obtained via the Aspirants Unite event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Notifications",
+  "sub": "",
+  "name": "Notification: Say Cheese!",
+  "icon": "Notification Say Cheese! Killing Notification.png",
+  "desc": "Killing Notification. Obtained via the MLBB X Sanrio Characters event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Cool Summer",
+  "icon": "Cool Summer Spawn Effect.png",
+  "desc": "Cool Summer"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Classic",
+  "icon": "Classic Spawn Effect.png",
+  "desc": "The Same as Before"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Emerald Road",
+  "icon": "Emerald Road Spawn Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Light & Dark",
+  "icon": "Light & Dark Spawn Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Spring Festival",
+  "icon": "Spring Festival Spawn Effect.png",
+  "desc": "Happy Spring Festival"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Starlight",
+  "icon": "Starlight Spawn Effect.png",
+  "desc": "Starlight Membership"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Wave of the World Animation",
+  "icon": "Wave of the World Animation Spawn Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Halloween",
+  "icon": "Halloween Spawn Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Christmas",
+  "icon": "Christmas Spawn Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "MSC Tournament",
+  "icon": "MSC Tournament Spawn Effect.png",
+  "desc": "MSC Top"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "MCL Tournament",
+  "icon": "MCL Tournament Spawn Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Sky Guardian",
+  "icon": "Sky Guardian Spawn Effect.png",
+  "desc": "Magic Dust Shop Exclusive"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Divine Wings",
+  "icon": "Divine Wings Spawn Effect.png",
+  "desc": "Obtain via Skin Bundle of Lesley - Angelic Agent"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "2019 M1 Glory",
+  "icon": "2019 M1 Glory Spawn Effect.png",
+  "desc": "Obtain via 2019 M1 Tournament Pass"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Gacha Party",
+  "icon": "Gacha Party Spawn Effect.png",
+  "desc": "Obtain from Gacha Party"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Super Descent",
+  "icon": "Super Descent Spawn Effect.png",
+  "desc": "Spawning Effects of the Superhero series, obtainable from Firebolt, Flare Up Event as limited reward."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Summer Gala",
+  "icon": "Summer Gala.png",
+  "desc": "Obtained from 2020 Summer Gala."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "The Arrival of The Sword",
+  "icon": "The Arrival of The Sword Spawn Effect.png",
+  "desc": "Sword series spawn effect. Can be obtained from The Legend of Sword event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Champion's Arrival",
+  "icon": "Champion's Arrival Spawn Effect.png",
+  "desc": "MCL Season Champion Spawn Effect."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Thunder Arrives",
+  "icon": "Thunder Arrives Spawn Effect.png",
+  "desc": "Thunder series limited spawn effect. Can be obtained from The Rolling Thunder event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "M2 Glory Spawn Effect",
+  "icon": "M2 Glory Spawn Effect.png",
+  "desc": "Gained from the Playoffs during the M2 Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "2021 Carnival",
+  "icon": "2021 Carnival Spawn Effect.png",
+  "desc": "Obtained from the 2021 Carnival Gacha Party Event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Arrival of the Storm",
+  "icon": "Arrival of the Storm Spawn Effect.png",
+  "desc": "Storm series limited Spawn Effect. Can be obtained from \"Brewing Storm\" event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "515 eParty",
+  "icon": "515 eParty Spawn Effect.png",
+  "desc": "Obtained for free from the Party Treasure event of 515 eParty 2021."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Arrival of the Future",
+  "icon": "Arrival of the Future Spawn Effect.png",
+  "desc": "Future series limited spawn effect. Can be obtained from the \"Future Foreseen\" event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Combat ready",
+  "icon": "Combat ready Spawn Effect.png",
+  "desc": "MLBB X Transformers series spawn effect."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Candy! Candy!",
+  "icon": "Candy! Candy! Spawn Effect.png",
+  "desc": "Obtained via 2021 Halloween event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Darkest Arrival",
+  "icon": "Darkest Arrival Spawn Effect.png",
+  "desc": "The Darkest Moment series spawn effect. Obtained via 2021 The Darkest Moment event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Boommander! Boom!",
+  "icon": "Boommander! Boom! Spawn Effect.png",
+  "desc": "Obtained via 2021 Boommander Mode event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Heart of Anima",
+  "icon": "Heart of Anima Spawn Effect.png",
+  "desc": "Spawn effect. Obtained via 2021 Fate Deniers event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "M3 Glorious Arrival",
+  "icon": "M3 Glorious Arrival Spawn Effect.png",
+  "desc": "Spawn effect. Obtained via 2021 M3 Pass."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Enticing Arrival",
+  "icon": "Enticing Arrival Spawn Effect.png",
+  "desc": "Crimson Charm series spawn effect. Obtained via the Crimson Charm event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Rebirth of Hope",
+  "icon": "Rebirth of Hope Spawn Effect.png",
+  "desc": "Spawn Effect. Obtained via the Aspirants Unite event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Arrival: Hello Kitty!",
+  "icon": "Arrival Hello Kitty! Spawn Effect.png",
+  "desc": "Spawn Effect. Obtained via the MLBB X Sanrio Characters event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "515! Fight!",
+  "icon": "515! Fight! Spawn Effect.png",
+  "desc": "Spawn Effect. Obtained via the 515 Trophy Battle event or the 515 M-Depot."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Foreboding Arrival",
+  "icon": "Foreboding Arrival Spawn Effect.png",
+  "desc": "The Foreboding Shadow series spawn effect. Obtained via the Foreboding Shadow 2022 event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Common",
+  "name": "Shy Snowman",
+  "icon": "Shy Snowman Spawn Effect.png",
+  "desc": "Upcoming"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Exclusive",
+  "name": "M1 Champion Spawn Effect",
+  "icon": "M1 Champion Spawn Effect.png",
+  "desc": "Limited-time reward from M1 Champion Exclusive Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Spawning Effects",
+  "sub": "Exclusive",
+  "name": "M2 Champion Spawn Effect",
+  "icon": "M2 Champion Spawn Effect.png",
+  "desc": "Limited-time reward from M2 Champion Exclusive Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "+",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Classic",
+  "icon": "Classic Recall Effect.png",
+  "desc": "The Same as Before"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Light & Dark",
+  "icon": "Light & Dark Recall Effect.png",
+  "desc": "Is balance the solution?"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Carp Windsocks Fluttering~",
+  "icon": "Carp Windsocks Fluttering~.png",
+  "desc": "Obtain via Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Halloween",
+  "icon": "Halloween Recall Effect.png",
+  "desc": "Trick or Treat!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Wave of the World Animation",
+  "icon": "Wave of the World Animation Recall Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Emerald Road",
+  "icon": "Emerald Road Recall Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Christmas",
+  "icon": "Christmas Recall Effect.png",
+  "desc": "[[File:Special Effects Tag.png50px]] Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Spring Festival",
+  "icon": "Spring Festival Recall Effect.png",
+  "desc": "[[File:Special Effects Tag.png50px]] Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "MSC Tournament",
+  "icon": "MSC Tournament Recall Effect.png",
+  "desc": "MSC Top"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "MCL Tournament",
+  "icon": "MCL Tournament Recall Effect.png",
+  "desc": "Limited-Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Starlight",
+  "icon": "Starlight Recall Effect.png",
+  "desc": "A sparkling display of stars"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Summer Gala",
+  "icon": "Summer Gala Recall Effect.png",
+  "desc": "[[File:Special Effects Tag.png50px]] Happy Summer Gala"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Sky Guardian",
+  "icon": "Sky Guardian Recall Effect.png",
+  "desc": "Magic Dust Shop Exclusive"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Fire Crown",
+  "icon": "Fire Crown Recall Effect.png",
+  "desc": "[[File:Epic Effects Tag.png50px]] Obtain via Limited-time Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "The Oriental Fighters",
+  "icon": "The Oriental Fighters Recall Effect.png",
+  "desc": "Own all 4 Oriental Fighters to Unlock."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "2019 M1 Glory",
+  "icon": "2019 M1 Glory Recall Effect.png",
+  "desc": "Obtain via 2019 M1 Tournament Pass+D56"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Seal of Anvil Crawlers",
+  "icon": "Seal of Anvil Crawlers Recall Effect.png",
+  "desc": "[[File:Epic Effects Tag.png50px]] Obtain via the limited-time bundle."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Snowman",
+  "icon": "Snowman Recall Effect.png",
+  "desc": "[[File:Special Effects Tag.png50px]] Do you want to make a snowman~?"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Seal of Eternal Flower",
+  "icon": "Seal of Eternal Flower Recall Effect.png",
+  "desc": "[[File:Epic Effects Tag.png50px]] Obtain via Limited-time Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Super Return",
+  "icon": "Super Return Recall Effect.png",
+  "desc": "Recalling Effect of the Superhero series, obtainable from Firebolt, Flare Up Event as limited reward."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Party King",
+  "icon": "Party King Recall Effect.png",
+  "desc": "515 Party Recall Effect"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "The Return of The Sword",
+  "icon": "The Return of The Sword Recall Effect.png",
+  "desc": "Sword series recall effect. Can be obtained from The Legend of Sword event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Champion's Return",
+  "icon": "Champion's Return Recall Effect.png",
+  "desc": "MCL Season Champion Recall Effect."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Blazing West Recall Effect",
+  "icon": "Blazing West Recall Effect.png",
+  "desc": "Obtained from the Blazing West event for free."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Thunder Returns",
+  "icon": "Thunder Returns Recall Effect.png",
+  "desc": "Thunder series limited recall effect. Can be obtained from The Rolling Thunder event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "M2 Glory Recall Effect",
+  "icon": "M2 Glory Recall Effect.png",
+  "desc": "Purchased from the Shop during the M2 Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Dashing Cat",
+  "icon": "Dashing Cat Recall Effect.png",
+  "desc": "[[File:Epic Effects Tag.png50px]] Animal Theme Recall Effect, obtained from Limited-time Bundles."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Return of the Storm",
+  "icon": "Return of the Storm Recall Effect.png",
+  "desc": "Storm series limited Recall Effect. Can be obtained from \"Brewing Storm\" event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Party Star",
+  "icon": "Party Star Recall Effect.png",
+  "desc": "Free recall effect from the Party Star event of 515 eParty 2021."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Return of the Future",
+  "icon": "Return of the Future Recall Effect.png",
+  "desc": "Future series limited recall effect. Can be obtained from the \"Future Foreseen\" event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "MLBB x Star Wars Recall Effect",
+  "icon": "MLBB x Star Wars Recall Effect.png",
+  "desc": "Obtained by exchanging from the \"MLBB x Star Wars\" event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "We are here, we are waiting",
+  "icon": "We are here, we are waiting Recall Effect.png",
+  "desc": "MLBB X Transformers series recall effect. Obtained via the MLBB X Transformers event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Lucky Golden Egg",
+  "icon": "Lucky Golden Egg Recall Effect.png",
+  "desc": "Animal-themed Recall Effect. Obtained from limited-time bundles."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Darkest Return",
+  "icon": "Darkest Return Recall Effect.png",
+  "desc": "The Darkest Moment series recall effect. Obtained via 2021 The Darkest Moment event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "5th Anniversary Is Here!",
+  "icon": "5th Anniversary Is Here! Recall Effect.png",
+  "desc": "Obtained via 2021 MLBB 5th Anniversary event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "M3 Glorious Return",
+  "icon": "M3 Glorious Return Recall Effect.png",
+  "desc": "Recall effect. Obtained via 2021 M3 Pass."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "M3 Savage Return",
+  "icon": "M3 Savage Return Recall Effect.png",
+  "desc": "Recall effect. Obtained via 2021 M3 Pass."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Homebound Lily",
+  "icon": "Homebound Lily Recall Effect.png",
+  "desc": "Recall effect. Obtained via 2021 Starlight Fest event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Enticing Return",
+  "icon": "Enticing Return Recall Effect.png",
+  "desc": "Crimson Charm series recall effect. Obtained via the Crimson Charm event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Return of Hope",
+  "icon": "Return of Hope Recall Effect.png",
+  "desc": "Recall Effect. Obtained via the Aspirants Unite Special Bonus event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Recall: Wonder Park",
+  "icon": "Recall Wonder Park Recall Effect.png",
+  "desc": "Recall Effect. Obtained via the MLBB X Sanrio Characters event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "515! Shuttle!",
+  "icon": "515! Shuttle! Recall Effect.png",
+  "desc": "Recall Effect. Obtained via the 515 Trophy Battle."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Common",
+  "name": "Foreboding Return",
+  "icon": "Foreboding Return Recall Effect.png",
+  "desc": "The Foreboding Shadow series recall effect. Obtained via the Foreboding Shadow 2022 event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "+",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "S.A.B.E.R Skin Exclusive",
+  "icon": "S.A.B.E.R Skin Exclusive Recall Effect.png",
+  "desc": "Collect All S.A.B.E.R. Skins"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "V.E.N.O.M Skin Exclusive",
+  "icon": "V.E.N.O.M Skin Exclusive Recall Effect.png",
+  "desc": "Unlocking by collecting all V.E.N.O.M. Series Skins"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "The King Of Fighters",
+  "icon": "The King Of Fighters Recall Effect.png",
+  "desc": "Unlock by collecting all KOF 2nd Series Skins"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "Star Cluster",
+  "icon": "Star Cluster Recall Effect.png",
+  "desc": "Unlock by collecting all Zodiac Series Skins"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "Lightborn's Soul",
+  "icon": "Lightborn's Soul Recall Effect.png",
+  "desc": "Unlock by collecting all Lightborn Series Skins"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "M1 Champion Recalling Effect",
+  "icon": "M1 Champion Recalling Effect.png",
+  "desc": "Limited-time reward from M1 Champion Exclusive Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "Dragon Mark",
+  "icon": "Dragon Mark Recall Effect.png",
+  "desc": "Unlock by collecting all Dragon Tamer Series Skins"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "Blazing Bounties",
+  "icon": "Blazing Bounties Recall Effect.png",
+  "desc": "Unlock by collecting all Blazing Bounties Series Skins"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Recall Effects",
+  "sub": "Exclusive",
+  "name": "M2 Champion Recalling Effect",
+  "icon": "M2 Champion Recalling Effect.png",
+  "desc": "Limited-time reward from M2 Champion Exclusive Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Classic",
+  "icon": "Classic Elimination Effect.png",
+  "desc": "The Same as Before"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "K.O",
+  "icon": "K.O Elimination Effect.png",
+  "desc": "Limited Time Event"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Roaming Ghost",
+  "icon": "Roaming Ghost Elimination Effect.png",
+  "desc": "Beat the soul of the enemies!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Super Kill",
+  "icon": "Super Kill Elimination Effect.png",
+  "desc": "Elimination Effect of the Superhero series, obtainable from Firebolt, Flare Up Event as limited Reward"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Time to Celebrate",
+  "icon": "Time to Celebrate Elimination Effect.png",
+  "desc": "515 Party Elimination Effect"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Calamity's End",
+  "icon": "Calamity's End Elimination Effect.png",
+  "desc": "Obtained from Limited-time Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "The Elimination of The Sword",
+  "icon": "The Elimination of The Sword Elimination Effect.png",
+  "desc": "Sword series elimination effect. Can be obtained from The Legend of Sword event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "R.I.P",
+  "icon": "R.I.P Elimination Effect.png",
+  "desc": "Rest in peace."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Champion's Domination",
+  "icon": "Champion's Domination Elimination Effect.png",
+  "desc": "MCL Season Champion Elimination Effect."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "STAR",
+  "icon": "STAR Elimination Effect.png",
+  "desc": "Obtained from limited-time events."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Thunder Strikes",
+  "icon": "Thunder Strikes Elimination Effect.png",
+  "desc": "Thunder series limited elimination effect. Can be obtained from The Rolling Thunder event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Elimination of the Storm",
+  "icon": "Elimination of the Storm Elimination Effect.png",
+  "desc": "Storm series limited Elimination Effect. Can be obtained from \"Brewing Storm\" event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Joyous Party",
+  "icon": "Joyous Party Elimination Effect.png",
+  "desc": "Available for a limited time from the 515 eParty 2021."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Starlight",
+  "icon": "Starlight Elimination Effect.png",
+  "desc": "Unlocked through Starlight Membership."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Elimination of the Future",
+  "icon": "Elimination of the Future Elimination Effect.png",
+  "desc": "Future series limited elimination effect. Can be obtained from the \"Future Foreseen\" event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Knockout",
+  "icon": "Knockout Elimination Effect.png",
+  "desc": "MLBB X Transformers series elimination effect. Obtained via the MLBB X Transformers event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Darkest Takedown",
+  "icon": "Darkest Takedown Elimination Effect.png",
+  "desc": "The Darkest Moment series elimination effect. Obtained via 2021 The Darkest Moment event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "M3 Glorious Takedown",
+  "icon": "M3 Glorious Takedown Elimination Effect.png",
+  "desc": "Elimination effect. Obtained via 2021 M3 Pass."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Enticing Takedown",
+  "icon": "Enticing Takedown Elimination Effect.png",
+  "desc": "Crimson Charm series elimination effect. Obtained via the Crimson Charm event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Strike of Hope",
+  "icon": "Strike of Hope Elimination Effect.png",
+  "desc": "Elimination Effect. Obtained after completing the stage tasks in the Hope Restored event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Knockout: Uh, Next Time",
+  "icon": "Knockout Uh, Next Time Elimination Effect.png",
+  "desc": "Elimination Effect. Obtained via the MLBB X Sanrio Characters event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "515! Knockout!",
+  "icon": "515! Knockout! Elimination Effect.png",
+  "desc": "Elimination Effect. Obtained after collecting the 515 M-World skins."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Common",
+  "name": "Foreboding Takedown",
+  "icon": "Foreboding Takedown Elimination Effect.png",
+  "desc": "The Foreboding Shadow series elimination effect. Obtained via the Foreboding Shadow 2022 event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Exclusive",
+  "name": "M1 Champion Elimination Effect",
+  "icon": "M1 Champion Elimination Effect.png",
+  "desc": "Limited-time reward from M1 Champion Exclusive Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Elimination Effects",
+  "sub": "Exclusive",
+  "name": "M2 Champion Elimination Effect",
+  "icon": "M2 Champion Elimination Effect.png",
+  "desc": "Limited-time reward from M2 Champion Exclusive Bundle"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Get over here",
+  "icon": "Get over here Custom Action.png",
+  "desc": "Have at me"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Chou}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Time to celebrate!",
+  "icon": "Time to celebrate! Custom Action.png",
+  "desc": "Easy peasy lemon squeezy"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Layla}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Anniversary Celebration",
+  "icon": "Anniversary Celebration Custom Action.png",
+  "desc": "Happy 5th Anniversary!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Miya}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "My bad",
+  "icon": "My bad Custom Action.png",
+  "desc": "It's alright, no biggie"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Tigreal}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Interesting",
+  "icon": "Interesting Custom Action.png",
+  "desc": "Let the show begin!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Roger}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Forced smile",
+  "icon": "Forced smile Custom Action.png",
+  "desc": "Ah, a lost cause."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Clint}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Puppet Dance",
+  "icon": "Puppet Dance Custom Action.png",
+  "desc": "Let's dance together!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Angela}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Salute",
+  "icon": "Salute Custom Action.png",
+  "desc": "Thanks for watching!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Lancelot}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Mock",
+  "icon": "Mock Custom Action.png",
+  "desc": "Try harder!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Harith}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Exhausted",
+  "icon": "Exhausted Custom Action.png",
+  "desc": "Gah! The muscles are tight."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Aldous}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Come at me!",
+  "icon": "Come at me! Custom Action.png",
+  "desc": "Custom Action - Optimus Prime"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Johnson}} - Optimus Prime",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Popping",
+  "icon": "Popping Custom Action.png",
+  "desc": "Custom Action - Bumblebee"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=X.Borg}} - Bumblebee",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Easy peasy!",
+  "icon": "Easy peasy! Custom Action.png",
+  "desc": "Custom Action - Megatron"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Granger}} - Megatron",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Swing",
+  "icon": "Swing Custom Action.png",
+  "desc": "Come and swing with me!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Chang'e}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Party Trick",
+  "icon": "Party Trick Custom Action.png",
+  "desc": "Toss, turn, catch!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Lesley}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Ninja Showtime",
+  "icon": "Ninja Showtime Custom Action.png",
+  "desc": "Ninja, Hanabi!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Hanabi}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Cutie Detected!",
+  "icon": "Cutie Detected! Custom Action.png",
+  "desc": "Custom Action - Angela \"Heartstring\""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Angela}} - Heartstring",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Higher Up",
+  "icon": "Higher Up Custom Action.png",
+  "desc": "Custom Action - Chang'e \"Moon Artist\""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Chang'e}} - Moon Artist",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Hand in Hand",
+  "icon": "Hand in Hand Custom Action.png",
+  "desc": "Custom Action - Floryn \"Fluffy Dream\""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Floryn}} - Fluffy Dream",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Always Vigilant",
+  "icon": "Always Vigilant Custom Action.png",
+  "desc": "Custom Action - Claude \"Bad Bro\""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Claude}} - Bad Bro",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Guffaw",
+  "icon": "Guffaw Custom Action.png",
+  "desc": "That's HILARIOUS!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Vale}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Windy Day",
+  "icon": "Windy Day Custom Action.png",
+  "desc": "Ah, my skirt!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Guinevere}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Rising Idol",
+  "icon": "Rising Idol Custom Action.png",
+  "desc": "Always in the limelight!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Wanwan}} - M-World Wanwan",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Bring it On",
+  "icon": "Bring it On Custom Action.png",
+  "desc": "Cyan Finch, Ling!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Ling}} - M-World Ling",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Breakdance",
+  "icon": "Breakdance Custom Action.png",
+  "desc": "Check out my new breakdance moves!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Yin}} - M-World Yin",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Don't Run!",
+  "icon": "Don't Run! Custom Action.png",
+  "desc": "Stop running away from me!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Guinevere}} - Psion of Tomorrow",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Show Off",
+  "icon": "Show Off Custom Action.png",
+  "desc": "Behold the true weapon master!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Zilong}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Belly Laugh",
+  "icon": "Belly Laugh Custom Action.png",
+  "desc": "Oh ho ho ho!"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Franco}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Landing Gear?",
+  "icon": "Landing Gear? Custom Action.png",
+  "desc": "Custom Action - Starscream"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Aldous}} - Starscream",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Roar!",
+  "icon": "Roar! Custom Action.png",
+  "desc": "Custom Action - Grimlock"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Roger}} - Grimlock",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Operation...Destruction...",
+  "icon": "Operation...Destruction... Custom Action.png",
+  "desc": "Custom Action - Soundwave & Ravage"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|name=Popol and Kupa}} - Soundwave & Ravage",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "Pose",
+  "icon": "Pose Custom Action.png",
+  "desc": "See my muscles?"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Battle Actions",
+  "sub": "Classic",
+  "name": "{{hi|Gatotkaca}}",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "MLBB",
+  "type": "Trail Effects",
+  "sub": "Common",
+  "name": "Classic",
+  "icon": "Classic Trail Effect.png",
+  "desc": "The Same as Before"
+ },
+ {
+  "tab": "MLBB",
+  "type": "Trail Effects",
+  "sub": "Common",
+  "name": "M3 Glorious Trail",
+  "icon": "M3 Glorious Trail Effect.png",
+  "desc": "M3 exclusive trail effect. Obtained via 2021 M3 Pass."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Trail Effects",
+  "sub": "Exclusive",
+  "name": "Fiend Haunter Exclusive Trail",
+  "icon": "Fiend Haunter Exclusive Trail Effect.png",
+  "desc": "Fiend Haunter's exclusive trail effect. Obtained via 2021 M3 Pass."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Thumbs Up",
+  "icon": "Thumbs Up Graffiti.png",
+  "desc": "Can be used in matches once equipped. Paints a Thumbs Up gesture on the ground."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Graffiti: Kitty",
+  "icon": "Graffiti Kitty Graffiti.png",
+  "desc": "Obtained via the MLBB X Sanrio Characters event. Can be used in matches once equipped."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Graffiti: Cinnamon",
+  "icon": "Graffiti Cinnamon Graffiti.png",
+  "desc": "Obtained via the MLBB X Sanrio Characters event. Can be used in matches once equipped."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Graffiti: Purin",
+  "icon": "Graffiti Purin Graffiti.png",
+  "desc": "Obtained via the MLBB X Sanrio Characters event. Can be used in matches once equipped."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Graffiti: Badtz-Maru",
+  "icon": "Graffiti Badtz-Maru Graffiti.png",
+  "desc": "Obtained via the MLBB X Sanrio Characters event. Can be used in matches once equipped."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "515",
+  "icon": "515 Graffiti.png",
+  "desc": "Obtained via the 515 All-Star (2022) event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Scared?",
+  "icon": "Scared? Graffiti.png",
+  "desc": "Obtained via the 515 All-Star (2022) event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Let's Win This!",
+  "icon": "Let's Win This! Graffiti.png",
+  "desc": "Obtained via the 515 All-Star (2022) event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Well Done",
+  "icon": "Well Done Graffiti.png",
+  "desc": "Obtained via the 515 All-Star (2022) event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Come on",
+  "icon": "Come on Graffiti.png",
+  "desc": "Obtained via the 515 All-Star (2022) event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Strong, Huh?",
+  "icon": "Strong, Huh? Graffiti.png",
+  "desc": "Obtained via the 515 All-Star (2022) event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Graffiti: Autobots",
+  "icon": "Graffiti Autobots Graffiti.png",
+  "desc": "Transformers exclusive graffiti. Obtained via the MLBB X Transformers event."
+ },
+ {
+  "tab": "MLBB",
+  "type": "Graffiti",
+  "sub": "Classic",
+  "name": "Graffiti: Decepticons",
+  "icon": "Graffiti Decepticons Graffiti.png",
+  "desc": "Transformers exclusive graffiti. Obtained via the MLBB X Transformers event."
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "Let's Dance!",
+  "icon": "Let's Dance! Custom Action.png",
+  "desc": "Come and dance!"
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "{{hi|name=Ragnar}} - Miner Ragnar",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "Come here!",
+  "icon": "Come here!_Custom_Action.png",
+  "desc": "Ding Dong"
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "Take Off",
+  "icon": "Take Off Custom Action.png",
+  "desc": "Take Off"
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "{{hi|name=Kaboom}} - Optimus Prime",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "Come This Way",
+  "icon": "Come This Way Custom Action.png",
+  "desc": "Come This Way"
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "All As Planned!",
+  "icon": "All As Planned! Custom Action.png",
+  "desc": "Custom Action - Bersi \"Bad Bersi\""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "{{hi|name=Bersi}} - Bad Bersi",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "Aerial Dance",
+  "icon": "Aerial Dance Custom Action.png",
+  "desc": "Custom Action - Rya \"Gamer Rya\""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "{{hi|name=Rya}} - Gamer Rya",
+  "icon": null,
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Battle Actions",
+  "sub": "",
+  "name": "Wanna Join Me?",
+  "icon": "Wanna Join Me? Custom Action.png",
+  "desc": "Custom Action - Rya \"Gamer Rya\""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Deploy",
+  "sub": "",
+  "name": "Classic (Default)",
+  "icon": "Classic (Default) Deploy Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Deploy",
+  "sub": "",
+  "name": "Happy Anniversary!",
+  "icon": "Happy Anniversary! Deploy Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Deploy",
+  "sub": "",
+  "name": "Overcharge",
+  "icon": "Overcharge Deploy Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Deploy",
+  "sub": "",
+  "name": "Hero",
+  "icon": "Hero Deploy Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Teleport",
+  "sub": "",
+  "name": "Classic (Default)",
+  "icon": "Classic (Default) Teleport Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Teleport",
+  "sub": "",
+  "name": "Hero",
+  "icon": "Hero Teleport Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Star Up",
+  "sub": "",
+  "name": "Classic (Default)",
+  "icon": "Classic (Default) Star Up Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Star Up",
+  "sub": "",
+  "name": "Happy Anniversary!",
+  "icon": "Happy Anniversary! Star Up Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Star Up",
+  "sub": "",
+  "name": "Hero",
+  "icon": "Hero Star Up Effect.png",
+  "desc": ""
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Interactive Item",
+  "sub": "",
+  "name": "Tomato",
+  "icon": "Tomato Interactive Item.png",
+  "desc": "Magic Chess Interactive gift. Can be used in matches."
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Interactive Item",
+  "sub": "",
+  "name": "Squid Ink",
+  "icon": "Squid Ink Interactive Item.png",
+  "desc": "Magic Chess Interactive gift. Can be used in matches."
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Interactive Item",
+  "sub": "",
+  "name": "Flying Saucer",
+  "icon": "Flying Saucer Interactive Item.png",
+  "desc": "Magic Chess Interactive gift. Can be used in matches."
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Interactive Item",
+  "sub": "",
+  "name": "Cake",
+  "icon": "Cake Interactive Item.png",
+  "desc": "Magic Chess Interactive gift. Can be used in matches."
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Interactive Item",
+  "sub": "",
+  "name": "Runner-Up",
+  "icon": "Runner-Up Interactive Item.png",
+  "desc": "Magic Chess Interactive gift. Can be used in matches."
+ },
+ {
+  "tab": "Magic Chess",
+  "type": "Magic Chess › Interactive Item",
+  "sub": "",
+  "name": "Black 8",
+  "icon": "Black 8 Interactive Item.png",
+  "desc": "Magic Chess Interactive gift. Can be used in matches."
+ }
+]

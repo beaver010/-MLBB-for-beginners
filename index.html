@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLBB Skills — Энциклопедия навыков героев Mobile Legends</title>
+<meta name="description" content="Описание навыков всех героев Mobile Legends: Bang Bang. Два режима — для новичков (простыми словами) и для профессионалов (точные цифры, урон по уровням, КД, мана).">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0f1a'/%3E%3Cpath d='M9 23 16 7l7 16h-3.4L16 14.5 12.4 23H9z' fill='%23f0b90b'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand" onclick="viewList()" title="На главную">
+      <div class="brand-logo">ML</div>
+      <div class="brand-text">
+        <h1>MLBB <span>Skills</span></h1>
+        <p>Энциклопедия навыков и скинов героев Mobile Legends: Bang Bang</p>
+      </div>
+    </div>
+    <nav class="main-tabs" id="mainTabs">
+      <button class="main-tab active" data-tab="skills" onclick="setTab('skills')">MLBB <span>Skills</span></button>
+      <button class="main-tab" data-tab="effects" onclick="setTab('effects')">MLBB <span>Эффекты</span></button>
+    </nav>
+    <div class="header-right">
+      <div class="mode-switch" id="modeSwitch" title="Режим описания навыков">
+        <button class="mode-btn mode-rookie active" data-mode="rookie" onclick="setMode('rookie')">
+          <span class="mode-ico">🎈</span> Новичок
+        </button>
+        <button class="mode-btn mode-pro" data-mode="pro" onclick="setMode('pro')">
+          <span class="mode-ico">⚔️</span> Профи
+        </button>
+      </div>
+      <div class="hero-count" id="heroCount"></div>
+    </div>
+  </div>
+</header>
+
+<main id="viewList" class="view list-view">
+
+  <section class="controls">
+    <div class="search-row">
+      <input type="search" id="searchInput" placeholder="Поиск героя: имя (рус / EN), роль, линия…" autocomplete="off">
+      <select id="roleFilter" title="Фильтр по роли"></select>
+      <select id="laneFilter" title="Фильтр по линии"></select>
+      <select id="diffFilter" title="Фильтр по сложности">
+        <option value="">Любая сложность</option>
+        <option value="1">Легко (1–4)</option>
+        <option value="2">Средне (5–7)</option>
+        <option value="3">Сложно (8–10)</option>
+      </select>
+      <select id="sortSelect" title="Сортировка">
+        <option value="name">По имени</option>
+        <option value="year">По году выхода</option>
+        <option value="diff">По сложности</option>
+      </select>
+    </div>
+    <div class="hint" id="listHint">Режим <b id="hintModeName">Новичок</b>: навыки описаны простыми словами, без цифр.</div>
+  </section>
+
+  <div id="heroGrid" class="hero-grid"></div>
+  <div id="gridStatus" class="grid-status"></div>
+
+</main>
+
+<section id="viewHero" class="view hero-view hidden">
+  <button class="back-btn" onclick="viewList()">← Все герои</button>
+  <div id="heroDetail"></div>
+</section>
+
+<main id="viewEffects" class="view effects-view hidden">
+  <section class="controls">
+    <div class="search-row">
+      <div class="eff-tabs" id="effTabs">
+        <button class="eff-tab active" data-eftab="skins" onclick="setEffTab('skins')">Скины <span class="eff-count" id="skinCountTab">…</span></button>
+      </div>
+      <input type="search" id="fxSearch" placeholder="Поиск: название, герой…" autocomplete="off">
+      <select id="fxHeroFilter" title="Фильтр по герою"></select>
+      <select id="fxTypeFilter" title="Фильтр по типу"></select>
+    </div>
+    <div class="hint" id="fxHint">Кликните по скину, чтобы посмотреть его крупно.</div>
+  </section>
+
+  <div id="fxGrid" class="skin-grid"></div>
+  <div id="fxStatus" class="grid-status"></div>
+</main>
+
+<section id="viewSkin" class="view skin-view hidden">
+  <button class="back-btn" onclick="viewEffects()">← Назад</button>
+  <div id="skinDetail"></div>
+</section>
+
+<footer class="site-footer">
+  <p>Фанатский проект. Данные о навыках взяты с <a href="https://mobile-legends.fandom.com/wiki/Mobile_Legends:_Bang_Bang_Wiki" target="_blank" rel="noopener">вики Mobile Legends (fandom)</a> и актуальны на дату сборки: <span id="genDate"></span>. Все права на игру принадлежат Moonton.</p>
+</footer>
+
+<script src="data/heroes.js"></script>
+<script src="data/effects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

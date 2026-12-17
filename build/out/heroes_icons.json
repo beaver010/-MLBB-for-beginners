@@ -1,0 +1,1932 @@
+{
+ "Aamon": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0b/Invisible_Armor.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Soul_Shards.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/52/Slayer_Shards.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/37/Endless_Shards.png/revision/latest"
+  }
+ },
+ "Akai": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Tai_Chi.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Headbutt.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Body_Slam.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d1/Heavy_Spin.png/revision/latest"
+  }
+ },
+ "Aldous": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Contract_Transform.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Contract_Soul_Steal.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a3/Contract_Explosion.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Contract_Chase_Fate.png/revision/latest"
+  }
+ },
+ "Alice": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Crimson_Blood_Banquet.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Crimson_Gleam.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2d/Doom_Waltz.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Throne_of_Ruin.png/revision/latest"
+  }
+ },
+ "Alpha": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Beta%2C_Advance%21.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/ba/Rotary_Impact.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Force_Swing.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Spear_of_Alpha.png/revision/latest"
+  }
+ },
+ "Alucard": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/04/Pursuit.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2d/Groundsplitter.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Whirling_Smash.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Fission_Wave.png/revision/latest"
+  }
+ },
+ "Angela": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7b/Smart_Heart.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Love_Waves.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a6/Puppet-on-a-String.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Heartguard.png/revision/latest"
+  }
+ },
+ "Argus": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/90/Warmonger.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e6/Demonic_Grip.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Meteoric_Sword.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Eternal_Evil.png/revision/latest"
+  }
+ },
+ "Arlott": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/48/Demon_Gaze.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7d/Dauntless_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/74/Vengeance_%28Arlott%29.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Final_Slash.png/revision/latest"
+  }
+ },
+ "Atlas": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/64/Frigid_Breath.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Annihilate.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Perfect_Match.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/41/Fatal_Links.png/revision/latest"
+  }
+ },
+ "Aulus": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/75/Fighting_Spirit.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/Aulus%2C_Charge%21.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/86/The_Power_of_Axe.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/84/Cleaving_Axe.png/revision/latest"
+  }
+ },
+ "Aurora": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Pride_of_Ice.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hailstone_Blast.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e9/Frosty_Breeze.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Frigid_Glacier.png/revision/latest"
+  }
+ },
+ "Badang": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Chivalry_Fist.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/55/Fist_Wind.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ce/Fist_Break.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Fist_Crack.png/revision/latest"
+  }
+ },
+ "Balmond": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Bloodthirst.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Soul_Lock.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Cyclone_Sweep.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/50/Lethal_Counter.png/revision/latest"
+  }
+ },
+ "Bane": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Shark_Bite.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e5/Crab_Claw_Cannon.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Ale.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Deadly_Catch.png/revision/latest"
+  }
+ },
+ "Barats": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Big_Guy.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d7/So-Called_Teamwork.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Missile_%27Expert%27.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6f/Detona%27s_Welcome.png/revision/latest"
+  }
+ },
+ "Baxia": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Baxia_Mark.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/23/Shield_Unity.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Shield_of_Spirit.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d1/Tortoise%27s_Puissance.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/76/The_Oriental_Fighters_BUFF.png/revision/latest"
+  }
+ },
+ "Beatrix": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Mechanical_Genius_%28Renner%29.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Masterful_Gunner.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Tactical_Reposition.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c9/Renner%27s_Apathy.png/revision/latest"
+  },
+  "Other": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Need_Backup.png/revision/latest"
+  }
+ },
+ "Belerick": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b2/Deadly_Thorns.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/af/Ancient_Seed.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/66/Nature%27s_Strike.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Wrath_of_Dryad.png/revision/latest"
+  }
+ },
+ "Benedetta": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Elapsed_Daytime.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e6/Phantom_Slash.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/An_Eye_for_An_Eye.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d3/Alecto_Final_Blow.png/revision/latest"
+  }
+ },
+ "Brody": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Abyss_Corrosion.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f3/Abyss_Impact.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Corrosive_Strike.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Torn-Apart_Memory.png/revision/latest"
+  }
+ },
+ "Bruno": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/79/Mecha_Legs.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Volley_Shot.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Slide.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fa/Worldie.png/revision/latest"
+  }
+ },
+ "Carmilla": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d9/Vampire_Pact.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5d/Crimson_Flower.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Bloodbath.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/37/Curse_of_Blood.png/revision/latest"
+  },
+  "Other": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/48/Vermeil_Shadow.png/revision/latest"
+  }
+ },
+ "Cecilion": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/55/Overflowing.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Bat_Impact.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Sanguine_Claws.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0f/Bats_Feast.png/revision/latest"
+  },
+  "Other": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Moonlit_Waltz.png/revision/latest"
+  }
+ },
+ "Chang'e": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Trouble_Maker.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c0/Starmoon_Shockwave.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Crescent_Moon.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Meteor_Shower.png/revision/latest"
+  }
+ },
+ "Chip": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Snack_Time%21.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Crash_Course.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Overtime.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Shortcut.png/revision/latest"
+  },
+  "Special": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Why_Walk%3F_%28grayscale%29.png/revision/latest"
+  }
+ },
+ "Chou": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Only_Fast.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/48/Jeet_Kune_Do.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Shunpo.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/65/The_Way_of_Dragon.png/revision/latest"
+  }
+ },
+ "Cici": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Performer%27s_Delight.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/59/Yo-Yo_Blitz.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2e/Buoyant_Bounce.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Curtain_Call.png/revision/latest"
+  }
+ },
+ "Claude": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Battle_Side-by-side.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Art_of_Thievery.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Battle_Mirror_Image.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Blazing_Duet.png/revision/latest"
+  }
+ },
+ "Clint": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9a/Double_Shot.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/39/Quick_Draw.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Trapping_Recoil.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Grenade_Bombardment.png/revision/latest"
+  }
+ },
+ "Cyclops": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Starlit_Hourglass.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9d/Stardust_Shock.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ca/Planets_Attack.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Star_Power_Lockdown.png/revision/latest"
+  }
+ },
+ "Diggie": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Young_Again.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4b/Auto_Alarm_Bomb.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Reverse_Time.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Time_Journey.png/revision/latest"
+  }
+ },
+ "Dori": {
+  "Skill 1": {
+   "image": null
+  },
+  "Ultimate": {
+   "image": null
+  }
+ },
+ "Dyrroth": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Wrath_of_the_Abyss.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Burst_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Spectre_Step.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Abysm_Strike.png/revision/latest"
+  }
+ },
+ "Edith": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Overload.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/64/Earth_Shatter.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Onward.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Primal_Wrath.png/revision/latest"
+  }
+ },
+ "Esmeralda": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Starmoon_Casket.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Frostmoon_Shield.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Stardust_Dance.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Falling_Starmoon.png/revision/latest"
+  }
+ },
+ "Estes": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b7/Scripture_of_the_Moon_Elf.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Moonlight_Immersion.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2f/Domain_of_Moon_Goddess.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Blessing_of_Moon_Goddess.png/revision/latest"
+  }
+ },
+ "Eudora": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Superconductor.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e6/Forked_Lightning.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d7/Ball_Lightning.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Thunder%27s_Wrath.png/revision/latest"
+  }
+ },
+ "Fanny": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Air_Superiority.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Tornado_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Steel_Cable.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Cut_Throat.png/revision/latest"
+  }
+ },
+ "Faramis": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7e/Vicious_Retrieval.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b4/Shadow_Stampede.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/14/Ghost_Bursters.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f5/Nether_Realm.png/revision/latest"
+  }
+ },
+ "Floryn": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Dew.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d6/Sow.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Sprout.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Bloom.png/revision/latest"
+  }
+ },
+ "Franco": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Wasteland_Force.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Iron_Hook.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Fury_Shock.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0d/Bloody_Hunt.png/revision/latest"
+  }
+ },
+ "Fredrinn": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Crystalline_Armor.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b3/Piercing_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Brave_Assault.png/revision/latest"
+  },
+  "Ultimate 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Energy_Eruption.png/revision/latest"
+  },
+  "Ultimate 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Appraiser%27s_Wrath.png/revision/latest"
+  }
+ },
+ "Freya": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9d/Power_of_Einherjar.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/55/Leap_of_Faith.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Valkyrie_Slash.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Valkyrie_Descent.png/revision/latest"
+  }
+ },
+ "Gatotkaca": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Steel_Bones.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Blast_Iron_Fist.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Unbreakable.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Avatar_of_the_Guardian.png/revision/latest"
+  }
+ },
+ "Gloo": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Stick%2C_Stick.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Slam%2C_Slam.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Spread%2C_Spread.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Grab%2C_Grab.png/revision/latest"
+  }
+ },
+ "Gord": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/69/Mystic_Favor.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Mystic_Projectile.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8b/Mystic_Injunction.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5d/Mystic_Gush.png/revision/latest"
+  }
+ },
+ "Granger": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Capriccio.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e2/Rhapsody.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Rondo.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/61/Death_Sonata.png/revision/latest"
+  }
+ },
+ "Grock": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Bastion_of_Stone.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Mighty_Swing.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Earthen_Rampart.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Tectonic_Charge.png/revision/latest"
+  }
+ },
+ "Guinevere": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Super_Magic.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Energy_Wave.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bd/Spatial_Migration.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/04/Violet_Requiem.png/revision/latest"
+  }
+ },
+ "Gusion": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Dagger_Specialist.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Sword_Spike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c8/Shadowblade_Slaughter.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/52/Incandescence.png/revision/latest"
+  }
+ },
+ "Hanabi": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Ninjutsu_Petal_Barrage.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5d/Ninjutsu_Equinox.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Ninjutsu_Soul_Scroll.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bc/Forbidden_Jutsu_Higanbana.png/revision/latest"
+  }
+ },
+ "Hanzo": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d0/Ame_no_Habakiri.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Ninjutsu_Demon_Feast.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4c/Ninjutsu_Dark_Mist.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Kinjutsu_Pinnacle_Ninja.png/revision/latest"
+  }
+ },
+ "Harith": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Key_Insight.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0f/Synchro_Fission.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Chrono_Dash.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Zaman_Force.png/revision/latest"
+  }
+ },
+ "Harley": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Magic_Master.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Poker_Trick.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Space_Escape.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/52/Deadly_Magic.png/revision/latest"
+  }
+ },
+ "Hayabusa": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Ninjutsu_Trace_of_Shadow.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/59/Ninjutsu_Phantom_Shuriken.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Ninjutsu_Quad_Shadow.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Ougi_Shadow_Kill.png/revision/latest"
+  }
+ },
+ "Helcurt": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9f/Shadow_of_Styx.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Hidden_Terror.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Deadly_Stinger.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b3/Dark_Night_Falls.png/revision/latest"
+  }
+ },
+ "Hilda": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Blessing_of_Wilderness.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Combat_Ritual.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f8/Art_of_Hunting.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Power_of_Wildness.png/revision/latest"
+  }
+ },
+ "Hirara": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Twin_Fans_Ukifune.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/23/Meisen-e.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a3/Kaerazu.png/revision/latest"
+  },
+  "1st + 2nd Combo Skill": {
+   "image": null
+  },
+  "2nd + 1st Combo Skill": {
+   "image": null
+  }
+ },
+ "Hylos": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Thickened_Blood.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Law_and_Order.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Ring_of_Punishment.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fa/Glorious_Pathway.png/revision/latest"
+  }
+ },
+ "Irithel": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b8/Jungle_Heart.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/af/Strafe.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Force_of_the_Queen.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/63/Heavy_Crossbow.png/revision/latest"
+  }
+ },
+ "Ixia": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/dc/Siphon_Starlium.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ce/Dual_Beam.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9f/Star_Helix.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0a/Full_Barrage.png/revision/latest"
+  }
+ },
+ "Jawhead": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Mecha_Suppression.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6f/Smart_Missiles.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Ejector.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Unstoppable_Force.png/revision/latest"
+  }
+ },
+ "Johnson": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Electro_Airbag.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bb/Impact_Wrench.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Electromagnetic_Waves.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Full_Throttle.png/revision/latest"
+  }
+ },
+ "Joy": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Humph%2C_Joy%27s_Angry%21.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c0/Look%2C_Leonin_Crystal%21.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Meow%2C_Rhythm_of_Joy%21.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/Ha%2C_Electrifying_Beats%21.png/revision/latest"
+  }
+ },
+ "Julian": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/69/Smith%27s_Legacy.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Scythe.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Sword.png/revision/latest"
+  },
+  "Skill 3": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ae/Chain.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Forsaken_Light_BUFF.png/revision/latest"
+  }
+ },
+ "Kadita": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/43/Thalassophobia.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Ocean_Ode.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Breath_of_the_Ocean.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Rough_Waves.png/revision/latest"
+  }
+ },
+ "Kagura": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/79/Yin_Yang_Gathering.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5d/Seimei_Umbrella_Open.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Rasho_Umbrella_Flee.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ce/Yin_Yang_Overturn.png/revision/latest"
+  }
+ },
+ "Kaja": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Wings_of_Lightning.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Ring_of_Order.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c9/Soaring_Wings.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Divine_Binding.png/revision/latest"
+  }
+ },
+ "Kalea": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Surge_of_Life.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Wavebreaker.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/91/Tidal_Strike.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a3/Tsunami_Slam.png/revision/latest"
+  }
+ },
+ "Karina": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Shadow_Combo.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9d/Dance_of_Blades.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Dance_of_Death.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/66/Shadow_Assault.png/revision/latest"
+  }
+ },
+ "Karrie": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Lightwheel_Mark.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Spinning_Lightwheel.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Phantom_Step.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/da/Speedy_Lightwheel.png/revision/latest"
+  }
+ },
+ "Khaleed": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fe/Sand_Walk.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Desert_Tornado.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d9/Quicksand_Guard.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Raging_Sandstorm.png/revision/latest"
+  }
+ },
+ "Khufra": {
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/04/Tyrant%27s_Revenge.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4c/Bouncing_Ball.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Tyrant%27s_Rage.png/revision/latest"
+  },
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/66/Spell_Curse.png/revision/latest"
+  }
+ },
+ "Kimmy": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Aerial_Dominance.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Anti-Grav_Thruster.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Starlium_Beam.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Traction_Pulse.png/revision/latest"
+  }
+ },
+ "Lancelot": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/42/Soul_Cutter.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Puncture.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/32/Thorned_Rose.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9d/Phantom_Execution.png/revision/latest"
+  }
+ },
+ "Lapu-Lapu": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/99/Homeland_Defender.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/84/Justice_Blades.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/aa/Jungle_Warrior.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Bravest_Fighter.png/revision/latest"
+  }
+ },
+ "Layla": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Malefic_Gun_-_Layla.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Malefic_Bomb.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b8/Void_Projectile.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Destruction_Rush.png/revision/latest"
+  }
+ },
+ "Leomord": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/The_Oath_Keeper.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Momentum.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Decimation_Assault.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Phantom_Steed.png/revision/latest"
+  }
+ },
+ "Lesley": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Lethal_Shot.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/32/Master_of_Camouflage.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Tactical_Grenade.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Ultimate_Snipe.png/revision/latest"
+  }
+ },
+ "Ling": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Cloud_Walker.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/14/Finch_Poise.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ae/Defiant_Sword.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Tempest_of_Blades.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/76/The_Oriental_Fighters_BUFF.png/revision/latest"
+  }
+ },
+ "Lolita": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7b/Noumenon_Energy_Core.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Power_Charge.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/da/Guardian%27s_Reflection.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Noumenon_Blast.png/revision/latest"
+  }
+ },
+ "Lukas": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b2/Hero%27s_Resolve.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Flash_Combo.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Flash_Step.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/67/Unleash_the_Beast.png/revision/latest"
+  }
+ },
+ "Lunox": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Dreamland_Twist.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Starlight_Pulse.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e2/Chaos_Assault.png/revision/latest"
+  },
+  "Skill 3": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Cosmic_Fission.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Order_%26_Chaos.png/revision/latest"
+  }
+ },
+ "Luo Yi": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Duality.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Dispersion.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c9/Rotation.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/74/Diversion.png/revision/latest"
+  }
+ },
+ "Lylia": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9c/Angry_Gloom.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b5/Magic_Shockwave.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Shadow_Energy.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Black_Shoes.png/revision/latest"
+  }
+ },
+ "Marcel": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f8/Platinum_Snap.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Framed_Moment.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/66/Tracking_Shot.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9c/Golden_Hour.png/revision/latest"
+  }
+ },
+ "Martis": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Asura%27s_Wrath.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Asura_Aura.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/41/Mortal_Coil.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6f/Decimation.png/revision/latest"
+  }
+ },
+ "Masha": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d1/Primal_Pact.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Feral_Swipe.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Claw_Strike.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Savage_Maul.png/revision/latest"
+  }
+ },
+ "Mathilda": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Ancestral_Guidance.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Soul_Bloom.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/16/Guiding_Wind.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/90/Circling_Eagle.png/revision/latest"
+  }
+ },
+ "Melissa": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/86/Doll_Buster.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b5/Falling%21.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/41/Eyes_on_You%21.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e4/Go_Away%21.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Forsaken_Light_BUFF.png/revision/latest"
+  }
+ },
+ "Minotaur": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7b/Rage_Incarnate.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b9/Despair_Stomp.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Motivation_Rage.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Minoan_Fury.png/revision/latest"
+  }
+ },
+ "Minsitthar": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/61/Mark_of_the_King.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/16/Spear_of_Glory.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Shield_Assault.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/King%27s_Calling.png/revision/latest"
+  }
+ },
+ "Miya": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d8/Moon_Blessing.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Moon_Arrow.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Arrow_of_Eclipse.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ec/Hidden_Moonlight.png/revision/latest"
+  }
+ },
+ "Moskov": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Spear_of_Quiescence.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fa/Abyss_Walker.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Spear_of_Misery.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Spear_of_Destruction.png/revision/latest"
+  }
+ },
+ "Nana": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/61/Molina%27s_Gift.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Magic_Boomerang.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Molina_Smooch.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d1/Molina_Blitz.png/revision/latest"
+  }
+ },
+ "Natalia": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/10/Assassin_Instinct.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Claw_Dash.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Smoke_Bomb.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c8/The_Hunt.png/revision/latest"
+  }
+ },
+ "Natan": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Theory_of_Everything.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Superposition.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/49/Interference%21.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Entropy%3F.png/revision/latest"
+  }
+ },
+ "Nolan": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Dimensional_Rift.png/revision/latest/scale-to-width-down/100"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bb/Expansion.png/revision/latest/scale-to-width-down/100"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/90/Gauge.png/revision/latest/scale-to-width-down/100"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Fracture.png/revision/latest/scale-to-width-down/100"
+  }
+ },
+ "Novaria": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Star_Trail.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Astral_Meteor.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Astral_Recall.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/03/Astral_Echo.png/revision/latest"
+  }
+ },
+ "Odette": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Lakeshore_Ambience.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5a/Avian_Authority.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/37/Blue_Nova.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e0/Swan_Song.png/revision/latest"
+  }
+ },
+ "Paquito": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/Champ_Stance.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Heavy_Left_Punch.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Jab.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/43/Knockout_Strike.png/revision/latest"
+  }
+ },
+ "Pharsa": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Spiritual_Unity.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Curse_of_Crow.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Energy_Impact.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Feathered_Air_Strike.png/revision/latest"
+  },
+  "Special": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Wings_by_Wings.png/revision/latest"
+  }
+ },
+ "Phoveus": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Demonic_Force.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Demonic_Impact.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Dark_Wave.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Infernal_Pursuit.png/revision/latest"
+  }
+ },
+ "Popol and Kupa": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/We_Are_Friends.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/71/Bite_%27em%2C_Kupa%21.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Kupa%2C_Help%21.png/revision/latest"
+  },
+  "Skill 3": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Popol%27s_Surprise.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/We_Are_Angry%21.png/revision/latest"
+  }
+ },
+ "Rafaela": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Divine_Resurrection.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Light_of_Retribution.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Holy_Healing.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Holy_Baptism.png/revision/latest"
+  }
+ },
+ "Roger": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Full_Moon_Curse.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Open_Fire.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hunter%27s_Steps.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b2/Wolf_Transformation.png/revision/latest"
+  }
+ },
+ "Ruby": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Let%27s_dance%21.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/90/Be_good%21.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0a/Don%27t_run%2C_Wolf_King%21.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/I%27m_offended%21.png/revision/latest"
+  }
+ },
+ "Saber": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Enemy%27s_Bane.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d9/Orbiting_Swords.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Charge.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Triple_Sweep.png/revision/latest"
+  }
+ },
+ "Selena": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/44/Symbiosis.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Abyssal_Trap.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Abyssal_Arrow.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b4/Primal_Darkness.png/revision/latest"
+  }
+ },
+ "Silvanna": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Knightess%27_Resolve.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Cometic_Lance_2.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8b/Spiral_Strangling.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8a/Imperial_Justice.png/revision/latest"
+  }
+ },
+ "Sora": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Mystic_Surge.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Sundering_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/Windstride.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cc/Shifting_Skies.png/revision/latest"
+  }
+ },
+ "Sun": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Simian_God.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Endless_Variety.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9c/Swift_Exchange.png/revision/latest"
+  },
+  "Skill 3": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/df/Instantaneous_Move.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b7/Clone_Techniques.png/revision/latest"
+  }
+ },
+ "Suyou": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3c/Transient_Immortal.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ca/Blade_Surge.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/01/Soul_Sever.png/revision/latest"
+  },
+  "Skill 3": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Evil_Queller.png/revision/latest"
+  }
+ },
+ "Terizla": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c3/Body_of_Smith.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3d/Revenge_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/Execution_Strike.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/49/Penalty_Zone.png/revision/latest"
+  }
+ },
+ "Thamuz": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/af/Grand_Lord_Lava.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/44/Molten_Scythes.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Chasm_Trample.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Cauterant_Inferno.png/revision/latest"
+  }
+ },
+ "Tigreal": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Fearless.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Attack_Wave.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3b/Sacred_Hammer.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Implosion.png/revision/latest"
+  }
+ },
+ "Uranus": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/71/Radiance.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/61/Ionic_Edge.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/71/Transcendent_Ward.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Consecration.png/revision/latest"
+  }
+ },
+ "Vale": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Windtalk.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Wind_Blade.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9d/Windblow.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b1/Windstorm.png/revision/latest"
+  }
+ },
+ "Valentina": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Primal_Force.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Shadow_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Arcane_Shade.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/37/I_Am_You.png/revision/latest"
+  }
+ },
+ "Valir": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Ashing.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Burst_Fireball.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Searing_Torrent.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Vengeance_Flame.png/revision/latest"
+  }
+ },
+ "Vexana": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ec/Nether_Touch.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Deathly_Grasp.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/37/Cursed_Blast.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Eternal_Guard.png/revision/latest"
+  }
+ },
+ "Wanwan": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/50/Tiger_Pace.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Swallow%27s_Path.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7e/Needles_in_Flowers.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/32/Crossbow_of_Tang.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/76/The_Oriental_Fighters_BUFF.png/revision/latest"
+  }
+ },
+ "X.Borg": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7b/Firaga_Armor.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Fire_Missiles.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Fire_Stake.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Last_Insanity.png/revision/latest"
+  }
+ },
+ "Xavier": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Transcendence.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/98/Infinite_Extension.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ad/Mystic_Field.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9a/Dawning_Light.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Forsaken_Light_BUFF.png/revision/latest"
+  }
+ },
+ "Yi Sun-shin": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Heavenly_Vow.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d9/Traceless.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b3/Blood_Floods.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Mountain_Shocker.png/revision/latest"
+  }
+ },
+ "Yin": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ad/Leave_It_to_Me.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e2/Charged_Punch.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ad/Instant_Blast.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/My_Turn.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Forsaken_Light_BUFF.png/revision/latest"
+  }
+ },
+ "Yu Zhong": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Cursing_Touch.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Dragon_Tail.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Soul_Grip.png/revision/latest"
+  },
+  "Skill 3": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Furious_Dive.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Black_Dragon_Form.png/revision/latest"
+  }
+ },
+ "Yve": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Galactic_Power.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Void_Blast.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Void_Crystal.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c8/Real_World_Manipulation.png/revision/latest"
+  }
+ },
+ "Zetian": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7e/Celestial_Armament.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/49/Phoenix_Strike.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Phoenix_Descent.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Fury_of_the_Phoenix.png/revision/latest"
+  }
+ },
+ "Zhask": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Decimation_%28Zhask%29.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/Nightmaric_Spawn.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/dc/Mind_Eater.png/revision/latest"
+  },
+  "Skill 3": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hive_Clones.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Dominator%27s_Descent.png/revision/latest"
+  }
+ },
+ "Zhuxin": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/dc/Crimson_Butterflies.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/43/Fluttering_Grace.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Lantern_Flare.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Crimson_Beacon.png/revision/latest"
+  }
+ },
+ "Zilong": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Dragon_Flurry.png/revision/latest"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Spear_Flip.png/revision/latest"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b6/Spear_Strike.png/revision/latest"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Supreme_Warrior.png/revision/latest"
+  },
+  "BUFF": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/76/The_Oriental_Fighters_BUFF.png/revision/latest"
+  }
+ },
+ "Obsidia": {
+  "Passive": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Return_to_Bone.png/revision/latest/scale-to-width-down/96?cb=20250918010853"
+  },
+  "Skill 1": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Abyssal_Bone_Needle.png/revision/latest/scale-to-width-down/96?cb=20250918010947"
+  },
+  "Skill 2": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Phantom_Shadowmeld.png/revision/latest/scale-to-width-down/96?cb=20250918011152"
+  },
+  "Ultimate": {
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/Hunt_of_Bone.png/revision/latest/scale-to-width-down/96?cb=20250918011139"
+  }
+ }
+}
